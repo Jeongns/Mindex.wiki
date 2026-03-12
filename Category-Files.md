@@ -21,7 +21,10 @@ reward:
 
 rewardButton:
   material: CHEST
-  customModelData: 1001
+  custom-model-data:
+    floats: [1001]
+    flags: []
+    strings: []
   name: "<green>광물 카테고리 보상"
   lore:
     - "<gray>광물 카테고리를 모두 완료하면"
@@ -29,7 +32,10 @@ rewardButton:
 
 claimedRewardButton:
   material: MINECART
-  customModelData: 1002
+  custom-model-data:
+    floats: [1002]
+    flags: []
+    strings: []
   name: "<gray>광물 카테고리 보상 수령 완료"
   lore:
     - "<dark_gray>이미 보상을 수령했습니다."
@@ -46,7 +52,10 @@ entries:
     name: "<aqua>다이아몬드"
     description: "<gray>다이아몬드를 도감에 등록합니다."
     material: DIAMOND
-    customModelData: 2001
+    custom-model-data:
+      floats: [2001]
+      flags: []
+      strings: []
     amount: 1
     reward:
       - "give <player> diamond 1"
@@ -85,7 +94,10 @@ reward:
 ```yml
 rewardButton:
   material: CHEST
-  customModelData: 1001
+  custom-model-data:
+    floats: [1001]
+    flags: []
+    strings: []
   name: "<green>광물 카테고리 보상"
   lore:
     - "<gray>광물 카테고리를 모두 완료하면"
@@ -93,7 +105,10 @@ rewardButton:
 ```
 
 - `material`: Bukkit `Material` 이름입니다.
-- `customModelData`: [선택] 버튼에 적용할 CustomModelData 정수값입니다.
+- `custom-model-data`: [선택] CustomModelData 설정 객체입니다.
+  - `floats`: [선택] float 리스트입니다.
+  - `flags`: [선택] boolean 리스트입니다.
+  - `strings`: [선택] 문자열 리스트입니다.
 - `name`: 버튼 이름입니다.
 - `lore`: [선택] 버튼 설명 문자열 리스트입니다.
 
@@ -104,14 +119,20 @@ rewardButton:
 ```yml
 claimedRewardButton:
   material: MINECART
-  customModelData: 1002
+  custom-model-data:
+    floats: [1002]
+    flags: []
+    strings: []
   name: "<gray>광물 카테고리 보상 수령 완료"
   lore:
     - "<dark_gray>이미 보상을 수령했습니다."
 ```
 
 - `material`: Bukkit `Material` 이름입니다.
-- `customModelData`: [선택] 버튼에 적용할 CustomModelData 정수값입니다.
+- `custom-model-data`: [선택] CustomModelData 설정 객체입니다.
+  - `floats`: [선택] float 리스트입니다.
+  - `flags`: [선택] boolean 리스트입니다.
+  - `strings`: [선택] 문자열 리스트입니다.
 - `name`: 수령 완료 후 보여줄 버튼 이름입니다.
 - `lore`: [선택] 수령 완료 후 보여줄 버튼 설명입니다.
 
@@ -131,7 +152,10 @@ entries:
 - `name`: GUI에 표시되는 엔트리 이름입니다.
 - `description`: 엔트리 설명입니다.
 - `material`: 등록 대상 Bukkit `Material`입니다.
-- `customModelData`: [선택] 등록 대상 아이템의 CustomModelData입니다. 설정하면 재질과 CustomModelData 둘 다 일치해야 등록됩니다.
+- `custom-model-data`: [선택] 등록 대상 아이템의 CustomModelData 설정 객체입니다. 설정하면 재질과 floats/flags/strings가 모두 일치해야 등록됩니다.
+  - `floats`: [선택] float 리스트입니다.
+  - `flags`: [선택] boolean 리스트입니다.
+  - `strings`: [선택] 문자열 리스트입니다.
 - `amount`: 필요한 등록 수량입니다.
 - `reward`: [선택] 엔트리 등록 보상 명령입니다. 문자열 1개 또는 문자열 리스트를 사용할 수 있습니다.
 

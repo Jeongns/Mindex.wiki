@@ -24,7 +24,11 @@ database:
 locked-entry-display:
   mode: FIXED_ITEM
   material: BARRIER
-  custom-model-data: 1001
+  name: "<gray>미등록 엔트리"
+  custom-model-data:
+    floats: [1001]
+    flags: []
+    strings: []
 
 sounds:
   menu-select:
@@ -94,14 +98,22 @@ database:
 locked-entry-display:
   mode: FIXED_ITEM
   material: BARRIER
-  custom-model-data: 1001
+  name: "<gray>미등록 엔트리"
+  custom-model-data:
+    floats: [1001]
+    flags: []
+    strings: []
 ```
 
 - `mode`: 잠금 엔트리 표시 방식입니다.
   - `FIXED_ITEM`: 모든 잠금 엔트리를 같은 아이템으로 표시합니다.
   - `ENTRY_ITEM_CUSTOM_MODEL_DATA`: 엔트리 원래 재질을 유지하고 CustomModelData만 바꿉니다.
 - `material`: `FIXED_ITEM` 모드에서 사용할 Bukkit `Material`입니다.
-- `custom-model-data`: [선택] 잠금 엔트리에 적용할 CustomModelData입니다.
+- `name`: [선택] 잠금 엔트리 이름입니다. 비워두면 원래 엔트리 이름을 그대로 사용합니다.
+- `custom-model-data`: [선택] CustomModelData 설정 객체입니다.
+  - `floats`: [선택] float 리스트입니다.
+  - `flags`: [선택] boolean 리스트입니다.
+  - `strings`: [선택] 문자열 리스트입니다.
 
 ## sounds
 
