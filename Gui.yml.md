@@ -42,11 +42,6 @@ defaultSymbols:
 
   "R":
     role: CLAIM_CATEGORY_REWARD
-    material: CHEST
-    name: "<gold>카테고리 완료 보상"
-    lore:
-      - "<gray>현재 카테고리를 완성하면"
-      - "<gray>이 버튼으로 보상을 수령합니다."
 
 categorySymbols:
   "M":
@@ -100,7 +95,7 @@ defaultSymbols:
 
 - `"<symbol>"`: 레이아웃에서 사용할 한 글자 심볼입니다.
 - `role`: 심볼 역할입니다.
-- `material`: Bukkit `Material` 이름입니다.
+- `material`: [선택] Bukkit `Material` 이름입니다.
 - `name`: [선택] 버튼 표시 이름입니다.
 - `lore`: [선택] 버튼 설명 문자열 리스트입니다.
 
@@ -112,6 +107,8 @@ defaultSymbols:
 - `NEXT_PAGE`: 다음 페이지 이동 버튼입니다.
 - `OPEN_DEFAULT`: 기본 카테고리 선택 화면으로 돌아가는 버튼입니다.
 - `CLAIM_CATEGORY_REWARD`: 현재 카테고리 완료 보상 수령 버튼입니다.
+- `ENTRY_SLOT`은 `role`만 정의해도 됩니다.
+- `CLAIM_CATEGORY_REWARD`도 `role`만 정의해도 됩니다. 실제 아이콘과 이름은 `categories/*.yml`의 `rewardButton`, `claimedRewardButton`을 사용합니다.
 
 ## categorySymbols
 
