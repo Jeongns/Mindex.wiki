@@ -167,6 +167,3 @@ messages:
 - `success`: 카테고리 보상 수령 성공 메시지입니다.
 - `not-complete`: 카테고리를 아직 다 채우지 못했을 때 메시지입니다.
 - `already-claimed`: 이미 해당 카테고리 보상을 받은 경우 메시지입니다.
-
-## auto-save-interval-minutes
-
