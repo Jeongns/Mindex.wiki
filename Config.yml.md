@@ -170,10 +170,3 @@ messages:
 
 ## auto-save-interval-minutes
 
-```yml
-auto-save-interval-minutes: 1
-```
-
-- dirty 상태 플레이어 데이터를 몇 분마다 저장할지 정합니다.
-- `0`: 자동 저장 비활성화
-- `1` 이상: 해당 분 간격으로 자동 저장
